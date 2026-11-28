@@ -66,8 +66,10 @@ Modified source files applied on top of the upstream MeshAgent tree:
 Assembles the meshcmd binary from a pre-built `meshagent_freebsd_x86-64` base binary and the patched `meshcmd.js`:
 
 ```sh
-# Adjust paths in make_meshcmd.py then:
-python3 scripts/make_meshcmd.py
+python3 scripts/make_meshcmd.py \
+    --binary meshagent_freebsd_x86-64 \
+    --script meshcmd/patches/meshcmd.js \
+    --output meshcmd_freebsd_x86-64
 # produces meshcmd_freebsd_x86-64
 ```
 
