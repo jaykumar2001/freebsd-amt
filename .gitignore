@@ -1,0 +1,9 @@
+*.o
+*.ko
+*.d
+*.a
+*.so
+meshcmd_freebsd_x86-64
+meshagent_freebsd_x86-64
+__pycache__/
+*.pyc
